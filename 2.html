@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Название сайта</title>
+    <style>
+        /* Общие стили */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f5f5f5;
+            padding: 20px 0;
+        }
+        
+        /* Контейнер */
+        .container {
+            width: 60%;
+            margin: 0 auto;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: white;
+        }
+        
+        /* Шапка */
+        header {
+            background-color: #7FFFD4;
+            background-image: url('images/168.png');
+            padding: 20px;
+            border-bottom: 1px solid #ccc;
+            border-radius: 5px 5px 0 0;
+            text-align: center;
+        }
+        
+        header h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        header h3 {
+            color: #666;
+            font-weight: normal;
+        }
+        
+        /* Основной контент */
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            min-height: 400px;
+        }
+        
+        .main-content {
+            flex: 0 0 80%;
+            padding: 20px;
+            background-color: #e6e6fa;
+            border-right: 1px solid #ccc;
+        }
+        
+        .main-content h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        .main-content p {
+            text-indent: 20px;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        /* Сайдбар */
+        aside {
+            flex: 0 0 20%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .sidebar-menu {
+            flex: 1;
+            padding: 20px;
+            background-color: #e6e6fa;
+            border-bottom: 1px solid #ccc;
+        }
+        
+        .sidebar-info {
+            flex: 1;
+            padding: 20px;
+            background-color: #e6e6fa;
+        }
+        
+        aside h3 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .menu-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            text-decoration: none;
+            color: #333;
+            transition: color 0.3s;
+        }
+        
+        .menu-item:hover {
+            color: #007196;
+        }
+        
+        .menu-item img {
+            width: 20px;
+            height: 20px;
+            margin-right: 8px;
+        }
+        
+        .menu-item span {
+            font-size: 14px;
+        }
+        
+        /* Подвал */
+        footer {
+            background-color: #7FFFD4;
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid #ccc;
+            border-radius: 0 0 5px 5px;
+        }
+        
+        footer h3 {
+            color: #333;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 1024px) {
+            .container {
+                width: 80%;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+            
+            main {
+                flex-direction: column;
+            }
+            
+            .main-content {
+                flex: 0 0 100%;
+                border-right: none;
+                border-bottom: 1px solid #ccc;
+            }
+            
+            aside {
+                flex: 0 0 100%;
+                flex-direction: row;
+            }
+            
+            .sidebar-menu, .sidebar-info {
+                flex: 1;
+                border-bottom: none;
+            }
+            
+            .sidebar-menu {
+                border-right: 1px solid #ccc;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            aside {
+                flex-direction: column;
+            }
+            
+            .sidebar-menu {
+                border-right: none;
+                border-bottom: 1px solid #ccc;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- ШАПКА САЙТА -->
+        <header>
+            <h1>Название сайта (организации)</h1>
+            <h3>Описание сайта</h3>
+        </header>
+        
+        <!-- ОСНОВНОЙ КОНТЕНТ И САЙДБАР -->
+        <main>
+            <!-- Основной контент -->
+            <article class="main-content">
+                <h2>Страница</h2>
+                <p>
+                    Здравствуйте уважаемые будущие веб-мастера!
+                    Мне 55 лет и я рад приветствовать Вас на своём сайте.
+                    Этот сайт первый, который я разработал самостоятельно,
+                    а до этого умел только входить в интернет.
+                </p>
+                <p>
+                    Почему я решил его сделать?
+                    За те 3 месяца, пока разбирался в
+                    сайтостроении и создавал этот ресурс обнаружилось,
+                    что авторы руководств по созданию
+                    сайтов считают многие нюансы само собой разумеющимися
+                    и не обращают на них внимание.
+                    А мне, учитывая возраст и «опыт», было не просто
+                    понять как раз эти нюансы, они отнимали больше всего
+                    времени.
+                </p>
+            </article>
+            
+            <!-- Сайдбар -->
+            <aside>
+                <!-- Меню -->
+                <nav class="sidebar-menu">
+                    <h3>Меню</h3>
+                    <a href="#" class="menu-item">
+                        <img src="http://trueimages.ru/img/00/06/f4fffdb5.png" alt="">
+                        <span>Страница</span>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <img src="http://trueimages.ru/img/31/ab/4dcb087c2ae4305edcd15171696.jpg" alt="">
+                        <span>Страница 1</span>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <img src="http://trueimages.ru/img/31/ab/4dcb087c2ae4305edcd15171696.jpg" alt="">
+                        <span>Страница 2</span>
+                    </a>
+                </nav>
+                
+                <!-- Дополнительная информация -->
+                <section class="sidebar-info">
+                    <h3>Общая информация</h3>
+                    <p>Текст общей информации или реклама</p>
+                </section>
+            </aside>
+        </main>
+        
+        <!-- ПОДВАЛ -->
+        <footer>
+            <h3>Подвал</h3>
+        </footer>
+    </div>
+</body>
+</html>

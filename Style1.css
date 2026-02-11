@@ -1,0 +1,163 @@
+/* ============================================
+   СТИЛИ ДЛЯ ВЫПОЛНЕНИЯ ВСЕХ 5 ТРЕБОВАНИЙ ЗАДАНИЯ
+   ============================================ */
+
+/* 
+   ТРЕБОВАНИЕ 2:
+   Оформление всех абзацев текста:
+   - Цвет шрифта — красный
+   - Цвет фона — голубой
+   - Рамка — черная, толщиной 3 px
+   - Расстояние от текста до границы родительского блока — 10 px со всех сторон
+*/
+p {
+    color: red;                    /* Цвет шрифта — красный */
+    background-color: lightblue;   /* Цвет фона — голубой */
+    border: 3px solid black;       /* Рамка — черная, толщиной 3 px */
+    padding: 10px;                 /* Отступ от текста до границы — 10 px со всех сторон */
+    margin: 15px 0;                /* Добавляем отступы сверху и снизу между абзацами */
+    box-sizing: border-box;        /* Чтобы padding учитывался в расчете размеров */
+}
+
+/* 
+   ТРЕБОВАНИЕ 3:
+   Один из абзацев оформлен другим стилем (используем id для тега p)
+   Стиль для абзаца с id="unique-paragraph"
+*/
+#unique-paragraph {
+    color: darkgreen;              /* Зеленый текст */
+    background-color: lightyellow; /* Светло-желтый фон */
+    font-weight: bold;             /* Жирный шрифт */
+    font-style: italic;            /* Курсив */
+    border: 3px dashed darkblue;   /* Синяя пунктирная рамка */
+    text-align: center;            /* Выравнивание по центру */
+    font-size: 1.1em;              /* Немного увеличенный размер шрифта */
+}
+
+/* 
+   ТРЕБОВАНИЕ 4:
+   Остальные два из трех абзацев оформлены другим стилем 
+   (используем class для двух тегов p)
+   Стиль для абзацев с class="styled-paragraph"
+*/
+.styled-paragraph {
+    color: purple;                 /* Фиолетовый текст */
+    background-color: lavender;    /* Лавандовый фон */
+    border: 3px dotted coral;      /* Коралловая точечная рамка */
+    font-family: 'Arial', sans-serif; /* Другой шрифт */
+    line-height: 1.6;              /* Увеличенный межстрочный интервал */
+    text-indent: 20px;             /* Красная строка */
+}
+
+/* 
+   ТРЕБОВАНИЕ 5:
+   Абзацы выводились по два в ряд 
+   (первый и второй на одном уровне, третий — ниже)
+   Используем стили обтекания для тегов div
+*/
+
+/* Контейнер для всех блоков */
+.blocks-container {
+    width: 100%;
+    overflow: auto;                /* Для корректного отображения обтекания */
+    margin: 20px 0;
+}
+
+/* Общий стиль для всех блоков div */
+.content-block {
+    padding: 15px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+/* Стиль для первого блока (левая колонка) */
+.block-first {
+    width: 48%;                    /* Ширина чуть меньше половины */
+    float: left;                   /* Обтекание слева */
+    margin-right: 2%;             /* Отступ справа */
+    background-color: #f0f8ff;    /* Светло-голубой фон для блока */
+    border-radius: 5px;           /* Закругленные углы */
+}
+
+/* Стиль для второго блока (правая колонка) */
+.block-second {
+    width: 48%;                    /* Ширина чуть меньше половины */
+    float: right;                  /* Обтекание справа */
+    margin-left: 2%;              /* Отступ слева */
+    background-color: #f0f8ff;    /* Светло-голубой фон для блока */
+    border-radius: 5px;           /* Закругленные углы */
+}
+
+/* Стиль для третьего блока (нижний ряд) */
+.block-third {
+    clear: both;                   /* Отмена обтекания - блок будет ниже */
+    width: 100%;                   /* Полная ширина */
+    background-color: #f0f8ff;    /* Светло-голубой фон для блока */
+    border-radius: 5px;           /* Закругленные углы */
+}
+
+/* Дополнительные улучшения для наглядности */
+.content-block h3 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+/* Эффекты при наведении на блоки */
+.content-block:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+    .block-first,
+    .block-second {
+        width: 100%;               /* На мобильных - полная ширина */
+        float: none;               /* Отмена обтекания */
+        margin: 10px 0;           /* Вертикальные отступы */
+    }
+    
+    .block-third {
+        clear: none;               /* На мобильных не нужно clear */
+        margin-top: 10px;
+    }
+    
+    p {
+        margin: 10px 0;           /* Уменьшаем отступы на мобильных */
+        padding: 8px;             /* Уменьшаем padding на мобильных */
+    }
+}
+
+/* Базовые стили для всей страницы */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+    color: #333;
+    background-color: #f9f9f9;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Стиль для заголовка страницы */
+.page-title {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #3498db;
+}
+
+/* Подвал страницы */
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    color: #7f8c8d;
+    font-size: 0.9em;
+    border-top: 1px solid #ecf0f1;
+}

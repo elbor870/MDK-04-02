@@ -1,21 +1,95 @@
-header
-{width: 100%;
-    height: 150px;
-    background: rgb(230, 90, 40);}
+/* Общий стиль для контейнера */
+div#container {
+  width: 73%;
+  border: none;
+  margin: auto;
+  position: relative; /* Для корректного позиционирования footer */
+  min-height: 100vh; /* Чтобы footer всегда был внизу */
+  padding-bottom: 50px; /* Место для footer */
+  box-sizing: border-box; /* Чтобы padding учитывался в высоте */
+}
 
-nav
-{width: 100%;
-height: 100px;
-background: rgb(6, 150, 130);
-margin-top: 30px;
-padding-left: 50px;}
+/* Стиль для заголовка страницы */
+header {
+  padding: 1em;
+  color: white;
+  background-color: #007196;
+  clear: left;
+  text-align: center;
+}
 
-main{background: #;}
-section{}
-article{}
-aside{}
+/* Стиль для подвала страницы */
+footer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 50px;
+  color: white;
+  background-color: #007196;
+  text-align: center;
+}
 
-footer
-{width: 100%;
-height: 100px;
-background: rgb(50, 100, 200)}
+/* Стиль для меню */
+nav {
+  float: right;
+  max-width: 160px;
+  height: 190px;
+  padding: 1em;
+  border: solid #333;
+  margin: 1em 0; /* Добавляем отступы сверху и снизу */
+  box-sizing: border-box; /* Чтобы padding учитывался в ширине */
+}
+
+/* Стиль для маркированного списка внутри меню */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Стиль для гиперссылок внутри меню */
+nav ul a {
+  text-decoration: none;
+  color: #333; /* Цвет ссылок по умолчанию */
+  display: block; /* Чтобы ссылки занимали всю ширину */
+  padding: 5px 0; /* Отступы для ссылок */
+}
+
+/* Стиль для блока статей */
+article {
+  padding: 1em;
+  margin-right: 180px; /* Чтобы текст не заходил под меню */
+  overflow: hidden; /* Для корректного обтекания */
+}
+
+/* Дополнительные улучшения */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif; /* Базовый шрифт */
+}
+
+/* Стиль при наведении на ссылки */
+nav ul a:hover {
+  color: #007196;
+  font-weight: bold;
+}
+
+/* Для мобильной адаптации (опционально) */
+@media (max-width: 768px) {
+  div#container {
+    width: 95%;
+  }
+  
+  nav {
+    float: none;
+    max-width: 100%;
+    height: auto;
+    margin: 1em auto;
+  }
+  
+  article {
+    margin-right: 0;
+  }
+}
